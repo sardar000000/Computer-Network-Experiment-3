@@ -1,0 +1,22 @@
+import socket
+
+
+# Create a UDP socket (IPv4, datagram).
+client_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+server_address = ("127.0.0.1", 12345)
+
+print("UDP Client Started")
+
+try:
+    while True:
+        message = input("Enter message (exit to quit): ")
+
+        if message.lower() == "exit":
+            break
+
+        # Send the message and wait for the server's reply.
+        client_socket.sendto(message.encode(), server_address)
+        response, server = client_socket.recvfrom(1024)
+        print("Server Response:", response.decode())
+finally:
+    client_socket.close()

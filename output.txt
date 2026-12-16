@@ -1,0 +1,24 @@
+EXPERIMENT 3 - UDP CLIENT-SERVER APPLICATION
+Server address: 127.0.0.1:12345 (IPv4 / UDP)
+
+SERVER WINDOW
+UDP Server is running...
+Waiting for client messages...
+Client: Hello Server
+Client Address: ('127.0.0.1', 44768)
+Client: Player 1 moved to position 10, 20
+Client Address: ('127.0.0.1', 44768)
+
+CLIENT WINDOW
+UDP Client Started
+Enter message (exit to quit): Hello Server
+Server Response: Message received by UDP Server
+Enter message (exit to quit): Player 1 moved to position 10, 20
+Server Response: Message received by UDP Server
+Enter message (exit to quit): exit
+
+VERIFICATION
+PASS: Two messages received and acknowledged.
+PASS: Both messages used the same client address and ephemeral port.
+PASS: exit closed the client without sending a datagram; client exit code 0.
+Server stopped after the test.

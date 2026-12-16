@@ -33,10 +33,15 @@ exit
 
 `exit` closes the client without sending a datagram. Stop the server with `Ctrl+C`.
 
+## Output screenshot
+
+![Experiment 3 UDP server and client output](output_screenshot.png)
+
 ## Files
 
 - `udp_server.py`: binds a UDP socket and replies to each datagram.
 - `udp_client.py`: sends user-entered messages and displays server replies.
 - `output.txt`: captured output from a successful local run. The client port is assigned by the operating system and may differ on another run.
+- `output_screenshot.png`: screenshot of the verified server and client output.
 
 UDP is connectionless: this example does not implement delivery guarantees, retransmission, or message ordering.

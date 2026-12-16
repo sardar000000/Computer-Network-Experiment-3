@@ -5,9 +5,9 @@ SERVER WINDOW
 UDP Server is running...
 Waiting for client messages...
 Client: Hello Server
-Client Address: ('127.0.0.1', 44768)
+Client Address: ('127.0.0.1', 53436)
 Client: Player 1 moved to position 10, 20
-Client Address: ('127.0.0.1', 44768)
+Client Address: ('127.0.0.1', 53436)
 
 CLIENT WINDOW
 UDP Client Started

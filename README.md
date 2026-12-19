@@ -6,8 +6,8 @@ Computer Networks Laboratory experiments in Python.
 
 | No. | Experiment | Folder |
 |---|---|---|
-| 1 | Identification of Network Hardware and Network Troubleshooting | [Experiment-1-Network-Hardware-and-Troubleshooting](Experiment-1-Network-Hardware-and-Troubleshooting/) |
-| 2 | DNS Client-Server Application | [Experiment-2-DNS-Client-Server-Application](Experiment-2-DNS-Client-Server-Application/) |
+| 1 | Identification of Network Hardware and Network Troubleshooting | [Experiment-1-Network-Hardware-and-Troubleshooting](Experiment-1-Network-Hardware-and-Troubleshooting/) (output and screenshot inside) |
+| 2 | DNS Client-Server Application | [Experiment-2-DNS-Client-Server-Application](Experiment-2-DNS-Client-Server-Application/) (output and screenshots inside) |
 | 3 | UDP Client-Server Communication (this folder's root files) | `udp_server.py`, `udp_client.py` in this folder |
 
 ## Experiment 3 - UDP Client-Server Communication

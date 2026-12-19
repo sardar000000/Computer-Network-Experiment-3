@@ -29,3 +29,9 @@ Options: `--gateway <IPv4>` overrides the detected gateway, `--redact-mac` hides
 The captured run was made in a restricted Linux sandbox that does not allow raw ICMP sockets. As a result, `ping` failed with `Operation not permitted`, so the loopback, gateway, and external IPv4 checks show `FAIL` even though the stack is working. DNS resolution (`google.com`) succeeded, and the script reported `DNS: PASS`. On a normal machine, the ping tests should pass when the network is reachable. Some networks also block ICMP, so a ping failure does not always mean the Internet is down.
 
 Physical hardware identification (switch, router, cable, NIC type) must be done by inspection; the scripts only see software-visible interfaces.
+
+## Output screenshot
+
+![Experiment 1 output](output_screenshot.png)
+
+The image is a rendering of the captured text in `output.txt`.

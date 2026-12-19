@@ -34,3 +34,15 @@ Or run `python3 dns_client.py` and type the domain when prompted. Stop the serve
 | `nonexistent.invalid` | `Error: Domain name could not be resolved.` |
 
 The exact addresses returned for `google.com` depend on the DNS server and may differ on other runs.
+
+## Output screenshots
+
+Client output:
+
+![Experiment 2 client output](client_screenshot.png)
+
+Server output:
+
+![Experiment 2 server output](server_screenshot.png)
+
+The images are renderings of the captured text in `client_output.txt` and `server_output.txt`.

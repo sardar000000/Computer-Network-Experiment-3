@@ -1,6 +1,18 @@
-# Computer Network - Experiment 3
+# Computer Network Lab
 
-A Python UDP client-server application for the Computer Networks Laboratory. The client sends messages to a server on `127.0.0.1:12345`; the server prints each message and replies with `Message received by UDP Server`.
+Computer Networks Laboratory experiments in Python.
+
+## Experiments
+
+| No. | Experiment | Folder |
+|---|---|---|
+| 1 | Identification of Network Hardware and Network Troubleshooting | [Experiment-1-Network-Hardware-and-Troubleshooting](Experiment-1-Network-Hardware-and-Troubleshooting/) |
+| 2 | DNS Client-Server Application | [Experiment-2-DNS-Client-Server-Application](Experiment-2-DNS-Client-Server-Application/) |
+| 3 | UDP Client-Server Communication (this folder's root files) | `udp_server.py`, `udp_client.py` in this folder |
+
+## Experiment 3 - UDP Client-Server Communication
+
+A Python UDP client-server application. The client sends messages to a server on `127.0.0.1:12345`; the server prints each message and replies with `Message received by UDP Server`.
 
 ## Requirements
 

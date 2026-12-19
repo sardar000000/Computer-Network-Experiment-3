@@ -1,0 +1,12 @@
+$ python tcp_client.py   (input: sample.txt)
+Enter the full path of the file to send: Connected to TCP server.
+Server: File received successfully
+File transfer completed.
+
+$ python tcp_client.py   (input: a 300 KB binary file)
+Enter the full path of the file to send: Connected to TCP server.
+Server: File received successfully
+File transfer completed.
+
+$ python tcp_client.py   (input: missing.txt)
+Enter the full path of the file to send: File not found.
